@@ -121,3 +121,7 @@ cargo fmt --all --check
 
 To record the demo again, install `vhs` and run `vhs docs/media/demo.tape` from
 the repository root.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
